@@ -1,15 +1,28 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Ephesis, Playfair_Display, Outfit } from "next/font/google";
 import "./globals.css";
+import Navigation from "@/components/layouts/Navigation";
+import Footer from "@/components/layouts/Footer";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const playfair = Playfair_Display({
   subsets: ["latin"],
+  variable: "--font-playfair",
+  weight: ["400", "700"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const ephesis = Ephesis({
   subsets: ["latin"],
+  variable: "--font-ephesis",
+  weight: ["400"],
+  display: "swap",
+});
+
+const outfit = Outfit({
+  subsets: ["latin"],
+  variable: "--font-outfit",
+  weight: ["400", "700"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -25,9 +38,11 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={` ${playfair.variable} ${ephesis.variable} ${outfit.variable} antialiased`}
       >
+        <Navigation />
         {children}
+        <Footer/>
       </body>
     </html>
   );

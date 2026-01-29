@@ -1,26 +1,50 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #E3D5CA;
+  --textcolor: #3D2B1F;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+  --font-ephesis: 'Ephesis', cursive;
+  --font-playfair: 'Playfair Display', serif;
+  --font-outfit: 'Outfit', sans-serif;
+  --color-rich-cho: #3D2B1F;
+  --color-warm-terracotta: #D47B52;
+  --color-soft-almond: #F5EBE0;
+  --color-deep-cream: #E3D5CA;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-deep-cream);
+  color: var(--color-rich-cho);
+  font-family: var(--font-outfit);
 }
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.8s ease-out 0.6s both;
+}
+
+/* 
+Rich Chocolate	#3D2B1F	Headlines, footer background, or primary text.
+Warm Terracotta	#D47B52	Buttons (CTA), icons, or accent borders.
+Soft Almond	#F5EBE0	Main background color (easier on eyes than pure white).
+Deep Cream	#E3D5CA	Secondary sections or card backgrounds.
+ */
+
