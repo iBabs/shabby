@@ -22,13 +22,13 @@ export default function Footer() {
     },
     {
       name: "TikTok",
-      href: "https://tiktok.com/@shabiebeautyhouse",
+      href: "https://tiktok.com/@shabie_beauty_house",
       icon: <FaTiktok size={24} />,
       color: "hover:text-pink-500",
     },
     {
       name: "Instagram",
-      href: "https://instagram.com/shabiebeautyhouse",
+      href: "https://instagram.com/shabie_beauty_house",
       icon: <FaInstagram size={24} />,
       color: "hover:text-pink-600",
     },

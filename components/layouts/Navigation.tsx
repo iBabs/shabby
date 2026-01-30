@@ -41,7 +41,7 @@ export default function Navigation() {
             ))}
 
             <Link
-              href="/book-appointment"
+              href="https://wa.me/2348124423047"
               className="ml-4 px-4 py-2 bg-warm-terracotta text-soft-almond rounded-md text-sm font-medium hover:bg-rich-cho transition-colors duration-200"
             >
               Book Appointment
@@ -100,7 +100,7 @@ export default function Navigation() {
                 onClick={() => setIsOpen(false)}
               >
                 <Link
-                  href="/book-appointment"
+                  href="https://wa.me/2348124423047"
                   className="ml-4 px-4 py-2 bg-warm-terracotta text-soft-almond rounded-md text-sm font-medium hover:bg-rich-cho transition-colors duration-200"
                 >
                   Book Appointment

@@ -23,9 +23,9 @@ export default function TrustStrip() {
       value: "500+",
       subtitle: "Beautiful Brides",
       services: [
-        { name: "Bridal Makeup Only", amount: 80000 },
-        { name: "Bridal + Bridal Party (5)", amount: 150000 },
-        { name: "Full Bridal Package", amount: 200000 },
+        { name: "Bridal Makeup Only", amount: "80000 +" },
+        { name: "Bridal + Bridal Party (5)", amount: "150000 +" },
+        { name: "Full Bridal Package", amount: "250000 +" },
       ],
     },
     {

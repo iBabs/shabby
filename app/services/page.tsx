@@ -41,7 +41,7 @@ export default function ServicesPage() {
         'Touch-ups (as agreed)',
         'Calm, professional on-site service'
       ],
-      priceRange: '₦80,000 - ₦200,000',
+      priceRange: '₦80,000 - ₦250,000 +',
       priceNote: 'Final price depends on look, location, and requirements'
     },
     {

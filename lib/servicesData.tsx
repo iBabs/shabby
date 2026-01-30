@@ -4,7 +4,7 @@ import { JSX } from "react";
 
 export interface ServiceOffering {
   name: string;
-  price: number;
+  price: number | string;
   description: string;
 }
 
@@ -25,7 +25,7 @@ export const servicesData: Service[] = [
     offerings: [
       { name: "Everyday Glam", price: 15000, description: "Natural, polished look for daily elegance" },
       { name: "Event Makeup", price: 30000, description: "Stunning looks for parties and events" },
-      { name: "Bridal Makeup", price: 80000, description: "Flawless bridal beauty that lasts" },
+      { name: "Bridal Makeup", price: "80,000 - 250,000 +", description: "Flawless bridal beauty that lasts" },
       { name: "Photoshoots & Special Occasions", price: 35000, description: "Camera-ready perfection" },
     ],
   },
@@ -37,7 +37,7 @@ export const servicesData: Service[] = [
     offerings: [
       { name: "Hair Styling", price: 20000, description: "Beautiful styles for any occasion" },
       { name: "Wig Installation", price: 25000, description: "Professional wig fitting and styling" },
-      { name: "Bridal Hair Styling", price: 60000, description: "Elegant bridal hair designs" },
+      { name: "Bridal Hair Styling", price: "60,000 - 100,000", description: "Elegant bridal hair designs" },
     ],
   },
   {
