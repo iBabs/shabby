@@ -33,7 +33,7 @@ export default function Hero() {
             Explore Services
           </Link>
           <Link
-            href="/book-appointment"
+            href="https://wa.me/2348124423047?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Shabie%20Beauty%20House."
             className="block px-8 py-3 border-2 border-warm-terracotta text-soft-almond rounded-lg hover:bg-warm-terracotta transition-all duration-300 transform hover:scale-105 hover:shadow-lg text-center font-semibold"
           >
             <FaCalendarCheck className="inline mr-2" />

@@ -41,7 +41,7 @@ export default function Navigation() {
             ))}
 
             <Link
-              href="https://wa.me/2348124423047"
+              href="https://wa.me/2348124423047?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Shabie%20Beauty%20House."
               className="ml-4 px-4 py-2 bg-warm-terracotta text-soft-almond rounded-md text-sm font-medium hover:bg-rich-cho transition-colors duration-200"
             >
               Book Appointment
@@ -100,7 +100,7 @@ export default function Navigation() {
                 onClick={() => setIsOpen(false)}
               >
                 <Link
-                  href="https://wa.me/2348124423047"
+                  href="https://wa.me/2348124423047?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Shabie%20Beauty%20House."
                   className="ml-4 px-4 py-2 bg-warm-terracotta text-soft-almond rounded-md text-sm font-medium hover:bg-rich-cho transition-colors duration-200"
                 >
                   Book Appointment
