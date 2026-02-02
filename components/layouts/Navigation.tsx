@@ -80,7 +80,7 @@ export default function Navigation() {
               initial={{ y: -20 }}
               animate={{ y: 0 }}
               transition={{ duration: 0.3, delay: 0.1 }}
-              className="px-2 pt-2 pb-3 space-y-1 text-center"
+              className="px-2 pt-2 pb-3 space-y-5 text-center"
             >
               {paths.map((path, index) => (
                 <motion.div
